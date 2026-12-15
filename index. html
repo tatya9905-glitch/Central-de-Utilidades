@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Central de Utilidades</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Central de Utilidades</h1>
+    </header>
+
+    <main>
+        <section class="apresentacao">
+            <h2>Bem-vindo!</h2>
+            <p>Esta página reúne ferramentas úteis para cálculos do dia a dia: calculadora de descontos, parcelas, simulador de investimentos e divisor de despesas.</p>
+            <p>Para iniciar as ferramentas, abra o console do navegador ou execute o script.</p>
+        </section>
+
+        <section class="ferramentas">
+            <div class="cartao">
+                <h3>🧮 Calculadora de Descontos</h3>
+                <p>Calcula o valor economizado e o preço final de um produto com desconto.</p>
+            </div>
+            <div class="cartao">
+                <h3>💳 Calculadora de Parcelas</h3>
+                <p>Calcula o valor de cada parcela sem juros.</p>
+            </div>
+            <div class="cartao">
+                <h3>📈 Simulador de Investimentos</h3>
+                <p>Simula a evolução de um investimento ao longo do tempo.</p>
+            </div>
+            <div class="cartao">
+                <h3>💰 Divisor de Despesas</h3>
+                <p>Divide despesas entre várias pessoas.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Projeto Integrador — Central de Utilidades</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
