@@ -15,7 +15,6 @@
         <section class="apresentacao">
             <h2>Bem-vindo!</h2>
             <p>Esta página reúne ferramentas úteis para cálculos do dia a dia: calculadora de descontos, parcelas, simulador de investimentos e divisor de despesas.</p>
-            <p>Para iniciar as ferramentas, abra o console do navegador ou execute o script.</p>
         </section>
 
         <section class="ferramentas">
